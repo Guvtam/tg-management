@@ -1,4 +1,5 @@
 from django import forms
+from core.widgets import ServicioInput
 
 from .models import Empresa, Contacto, Oportunidad, Actividad
 
@@ -216,10 +217,10 @@ class OportunidadForm(forms.ModelForm):
                     "placeholder": "Describe la necesidad o alcance preliminar...",
                 }
             ),
-            "servicio_interes": forms.TextInput(
+            "servicio_interes": ServicioInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Ej.: Desarrollo web, Power BI, automatización",
+                    "placeholder": "Consultoría, desarrollo o análisis",
                 }
             ),
             "etapa": forms.Select(

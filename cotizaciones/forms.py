@@ -265,7 +265,7 @@ class ItemCotizacionForm(forms.ModelForm):
                 attrs={
                     "class": "form-control",
                     "placeholder": (
-                        "Ej.: Desarrollo de sitio web corporativo"
+                        "Consultoría, desarrollo o análisis"
                     ),
                 }
             ),

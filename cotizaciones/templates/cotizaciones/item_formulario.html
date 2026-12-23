@@ -17,6 +17,30 @@
 
     <div class="panel formulario">
 
+        {% if mostrar_tarifario %}
+            {% if tarifario %}
+                <form method="get" class="campo" style="margin-bottom: 1.5rem">
+                    <label for="tarifa">Tarifario TG · CLP antes de impuestos</label>
+                    <select id="tarifa" name="tarifa" class="form-control">
+                        <option value="">Ítem personalizado</option>
+                        {% regroup tarifario by area as grupos %}
+                        {% for grupo in grupos %}
+                            <optgroup label="{{ grupo.grouper }}">
+                            {% for opcion in grupo.list %}
+                                <option value="{{ opcion.codigo }}" {% if elegido.codigo == opcion.codigo %}selected{% endif %}>
+                                    {{ opcion.codigo }} · {{ opcion.nombre }} · {{ opcion.clp }} / {{ opcion.unidad|lower }}
+                                </option>
+                            {% endfor %}
+                            </optgroup>
+                        {% endfor %}
+                    </select>
+                    <small>Cargar reemplaza los datos sin guardar. Para planes indica los meses en Cantidad. Para hosting y dominio, los años. Evita duplicar los servicios de un paquete.</small>
+                    <div><button class="boton boton-secundario" type="submit">Cargar tarifa</button></div>
+                </form>
+            {% else %}
+                <p>El tarifario es en CLP. Ingresa los precios en la moneda de la cotización.</p>
+            {% endif %}
+        {% endif %}
         <form method="post" novalidate>
             {% csrf_token %}
 

@@ -1,0 +1,6 @@
+{% include "django/forms/widgets/text.html" %}
+<datalist id="{{ widget.attrs.list }}">
+    {% for opcion in tarifario %}
+        <option value="{{ opcion.nombre }}">{{ opcion.area }} · {{ opcion.clp }}</option>
+    {% endfor %}
+</datalist>

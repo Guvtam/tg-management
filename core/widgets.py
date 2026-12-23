@@ -1,5 +1,7 @@
 from django import forms
 
+from .tarifario import TARIFARIO
+
 
 class ServicioInput(forms.TextInput):
     template_name = "core/servicio_tg.html"
@@ -8,4 +10,5 @@ class ServicioInput(forms.TextInput):
         context = super().get_context(name, value, attrs)
         attributes = context["widget"]["attrs"]
         attributes["list"] = f"servicios-{attributes.get('id', name)}"
+        context["tarifario"] = TARIFARIO
         return context

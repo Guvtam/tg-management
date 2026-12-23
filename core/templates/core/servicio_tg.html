@@ -1,22 +1,6 @@
 {% include "django/forms/widgets/text.html" %}
 <datalist id="{{ widget.attrs.list }}">
-
-    <option value="Consultoría tecnológica: diagnóstico de procesos"></option>
-    <option value="Evaluación de herramientas y plan de implementación"></option>
-
-
-    <option value="Desarrollo de sitio web corporativo"></option>
-    <option value="Tienda en línea"></option>
-    <option value="Página de campaña"></option>
-    <option value="Catálogo digital"></option>
-    <option value="Sistema a medida"></option>
-    <option value="Integración y automatización"></option>
-    <option value="Hosting y dominio"></option>
-    <option value="Mantención mensual"></option>
-
-
-    <option value="Análisis de ventas y operación"></option>
-    <option value="Panel de indicadores"></option>
-    <option value="Seguimiento mensual de indicadores"></option>
-
+    {% for opcion in tarifario %}
+        <option value="{{ opcion.nombre }}">{{ opcion.area }} · {{ opcion.clp }}</option>
+    {% endfor %}
 </datalist>

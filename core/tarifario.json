@@ -1,0 +1,317 @@
+[
+  {
+    "codigo": "TG01",
+    "area": "Consultoría",
+    "nombre": "Asesoría tecnológica",
+    "unidad": "Hora",
+    "precio": 45000,
+    "detalle": "Sesión de 60 minutos sobre una decisión concreta y resumen por correo.",
+    "servicio": "consulting"
+  },
+  {
+    "codigo": "TG02",
+    "area": "Consultoría",
+    "nombre": "Diagnóstico de proceso",
+    "unidad": "Proyecto",
+    "precio": 149000,
+    "detalle": "Una entrevista, mapa de un proceso y tres mejoras priorizadas.",
+    "servicio": "consulting"
+  },
+  {
+    "codigo": "TG03",
+    "area": "Consultoría",
+    "nombre": "Selección de software",
+    "unidad": "Proyecto",
+    "precio": 249000,
+    "detalle": "Comparación de hasta tres CRM o ERP por funciones, costo y adopción.",
+    "servicio": "consulting"
+  },
+  {
+    "codigo": "TG04",
+    "area": "Consultoría",
+    "nombre": "Levantamiento técnico",
+    "unidad": "Proyecto",
+    "precio": 349000,
+    "detalle": "Dos talleres, requisitos de un módulo, criterios de aceptación y estimación.",
+    "servicio": "consulting"
+  },
+  {
+    "codigo": "TG05",
+    "area": "Desarrollo",
+    "nombre": "Web estática",
+    "unidad": "Proyecto",
+    "precio": 149000,
+    "detalle": "Una página informativa de tres secciones con WhatsApp, sin administrador.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG06",
+    "area": "Desarrollo",
+    "nombre": "Landing page",
+    "unidad": "Proyecto",
+    "precio": 199000,
+    "detalle": "Hasta cinco secciones, formulario, WhatsApp y medición de un evento.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG07",
+    "area": "Desarrollo",
+    "nombre": "Sitio corporativo",
+    "unidad": "Proyecto",
+    "precio": 399000,
+    "detalle": "Hasta cinco páginas, formulario, diseño adaptable y SEO básico.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG08",
+    "area": "Desarrollo",
+    "nombre": "Blog",
+    "unidad": "Proyecto",
+    "precio": 299000,
+    "detalle": "Portada, plantilla de artículo, administrador y tres publicaciones iniciales.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG09",
+    "area": "Desarrollo",
+    "nombre": "Catálogo 5",
+    "unidad": "Proyecto",
+    "precio": 249000,
+    "detalle": "Cinco fichas y consultas por WhatsApp, sin pagos.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG10",
+    "area": "Desarrollo",
+    "nombre": "Catálogo 10",
+    "unidad": "Proyecto",
+    "precio": 319000,
+    "detalle": "Diez fichas, categorías y consultas por WhatsApp.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG11",
+    "area": "Desarrollo",
+    "nombre": "Catálogo 20",
+    "unidad": "Proyecto",
+    "precio": 419000,
+    "detalle": "Veinte fichas, categorías, filtro y consultas por WhatsApp.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG12",
+    "area": "Desarrollo",
+    "nombre": "Tienda 10",
+    "unidad": "Proyecto",
+    "precio": 749000,
+    "detalle": "Hasta diez productos, carrito y una pasarela estándar.",
+    "servicio": "ecommerce"
+  },
+  {
+    "codigo": "TG13",
+    "area": "Desarrollo",
+    "nombre": "Tienda 20",
+    "unidad": "Proyecto",
+    "precio": 890000,
+    "detalle": "Hasta veinte productos, carrito, pago, inventario y despacho básico.",
+    "servicio": "ecommerce"
+  },
+  {
+    "codigo": "TG14",
+    "area": "Desarrollo",
+    "nombre": "Tienda ampliada",
+    "unidad": "Proyecto",
+    "precio": 1190000,
+    "detalle": "De 21 a 50 productos, pago, inventario y dos reglas de despacho. Más de 50 requiere evaluación.",
+    "servicio": "ecommerce"
+  },
+  {
+    "codigo": "TG15",
+    "area": "Desarrollo",
+    "nombre": "Automatización",
+    "unidad": "Proyecto",
+    "precio": 199000,
+    "detalle": "Un flujo entre dos herramientas con conectores disponibles y una prueba.",
+    "servicio": "system"
+  },
+  {
+    "codigo": "TG16",
+    "area": "Desarrollo",
+    "nombre": "Integración API",
+    "unidad": "Proyecto",
+    "precio": 349000,
+    "detalle": "Un intercambio unidireccional con una API documentada y entorno de prueba.",
+    "servicio": "system"
+  },
+  {
+    "codigo": "TG17",
+    "area": "Desarrollo",
+    "nombre": "Sistema a medida",
+    "unidad": "Proyecto",
+    "precio": 1490000,
+    "detalle": "Desde un módulo con dos perfiles, registro, edición, búsqueda y exportación. Validar requisitos.",
+    "servicio": "system"
+  },
+  {
+    "codigo": "TG18",
+    "area": "Desarrollo",
+    "nombre": "Desarrollo adicional",
+    "unidad": "Hora",
+    "precio": 35000,
+    "detalle": "Cambios de alcance aprobados por escrito antes de comenzar.",
+    "servicio": "system"
+  },
+  {
+    "codigo": "TG19",
+    "area": "Análisis",
+    "nombre": "Informe de negocio",
+    "unidad": "Informe",
+    "precio": 149000,
+    "detalle": "Una planilla limpia, cinco indicadores, hallazgos y recomendaciones.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG20",
+    "area": "Análisis",
+    "nombre": "Analítica web",
+    "unidad": "Proyecto",
+    "precio": 279000,
+    "detalle": "Un sitio, GA4, Tag Manager, cinco eventos y un panel de una página.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG21",
+    "area": "Análisis",
+    "nombre": "Panel de indicadores",
+    "unidad": "Proyecto",
+    "precio": 349000,
+    "detalle": "Una fuente limpia, dos páginas, ocho indicadores y sesión de entrega.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG22",
+    "area": "Análisis",
+    "nombre": "Panel integrado",
+    "unidad": "Proyecto",
+    "precio": 649000,
+    "detalle": "Hasta tres fuentes compatibles, tres páginas, quince indicadores y una actualización programada.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG23",
+    "area": "Análisis",
+    "nombre": "Preparación de datos",
+    "unidad": "Hora",
+    "precio": 35000,
+    "detalle": "Depuración, normalización o conciliación de archivos.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG24",
+    "area": "Soporte",
+    "nombre": "Soporte técnico",
+    "unidad": "Hora",
+    "precio": 30000,
+    "detalle": "Asistencia remota en horario hábil, con aprobación previa.",
+    "servicio": "other"
+  },
+  {
+    "codigo": "TG25",
+    "area": "Infraestructura",
+    "nombre": "Hosting",
+    "unidad": "Año",
+    "precio": 65990,
+    "detalle": "Alojamiento básico para un sitio. Confirmar capacidad y renovación con proveedor.",
+    "servicio": "other"
+  },
+  {
+    "codigo": "TG26",
+    "area": "Infraestructura",
+    "nombre": "Dominio .cl",
+    "unidad": "Año",
+    "precio": 12990,
+    "detalle": "Registro o renovación de un dominio disponible. Confirmar costo vigente.",
+    "servicio": "other"
+  },
+  {
+    "codigo": "TG27",
+    "area": "Paquete",
+    "nombre": "Captación",
+    "unidad": "Proyecto",
+    "precio": 229000,
+    "detalle": "Una hora de asesoría y landing page con medición de contacto. Por separado $244.000.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG28",
+    "area": "Paquete",
+    "nombre": "Presencia y medición",
+    "unidad": "Proyecto",
+    "precio": 599000,
+    "detalle": "Sitio corporativo y analítica web. Por separado $678.000.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG29",
+    "area": "Paquete",
+    "nombre": "Ventas en línea",
+    "unidad": "Proyecto",
+    "precio": 1059000,
+    "detalle": "Tienda 20 y analítica web con eventos de compra. Por separado $1.169.000.",
+    "servicio": "ecommerce"
+  },
+  {
+    "codigo": "TG30",
+    "area": "Paquete",
+    "nombre": "Control de gestión",
+    "unidad": "Proyecto",
+    "precio": 449000,
+    "detalle": "Diagnóstico de un proceso y panel de indicadores. Por separado $498.000.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG31",
+    "area": "Plan",
+    "nombre": "Mantención web",
+    "unidad": "Mes",
+    "precio": 49900,
+    "detalle": "Un sitio, revisión de actualizaciones y respaldo, ajustes menores. Hasta 1 h total al mes.",
+    "servicio": "web"
+  },
+  {
+    "codigo": "TG32",
+    "area": "Plan",
+    "nombre": "Soporte y mejoras",
+    "unidad": "Mes",
+    "precio": 119000,
+    "detalle": "Un sitio o sistema, mantenimiento, soporte y ajustes. Hasta 3 h totales al mes.",
+    "servicio": "other"
+  },
+  {
+    "codigo": "TG33",
+    "area": "Plan",
+    "nombre": "Asesoría continua",
+    "unidad": "Mes",
+    "precio": 129000,
+    "detalle": "Dos reuniones de 60 min y una hora para seguimiento del plan. Hasta 3 h al mes.",
+    "servicio": "consulting"
+  },
+  {
+    "codigo": "TG34",
+    "area": "Plan",
+    "nombre": "Seguimiento de datos",
+    "unidad": "Mes",
+    "precio": 149000,
+    "detalle": "Un panel existente, revisión de datos, informe y reunión de 30 min. Hasta 4 h al mes.",
+    "servicio": "data"
+  },
+  {
+    "codigo": "TG35",
+    "area": "Plan",
+    "nombre": "Gestión integral",
+    "unidad": "Mes",
+    "precio": 289000,
+    "detalle": "Hasta 3 h de soporte, 2 h de consultoría y 3 h de análisis de un panel existente al mes.",
+    "servicio": "other"
+  }
+]

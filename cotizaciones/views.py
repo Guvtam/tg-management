@@ -6,6 +6,7 @@ from django.template.loader import get_template
 from django.utils import timezone
 from xhtml2pdf import pisa
 
+from core.tarifario import POR_CODIGO, TARIFARIO
 from .forms import CotizacionForm, ItemCotizacionForm
 from .models import Cotizacion, ItemCotizacion
 
@@ -287,6 +288,19 @@ def item_crear(request, cotizacion_pk):
         pk=cotizacion_pk,
     )
 
+    catalogo = TARIFARIO if cotizacion.moneda == Cotizacion.Moneda.CLP else []
+    elegido = POR_CODIGO.get(request.GET.get("tarifa")) if catalogo else None
+    valores = {}
+    if elegido:
+        valores = {
+            "descripcion": elegido["nombre"],
+            "detalle": f"{elegido['codigo']} · {elegido['detalle']}",
+            "unidad": elegido["unidad"],
+            "precio_unitario": elegido["precio"],
+        }
+        if elegido["area"] == "Plan":
+            valores["detalle"] += " Pago mensual anticipado. Horas no acumulables."
+
     ultimo_orden = cotizacion.items.aggregate(
         ultimo=Max("orden")
     )["ultimo"]
@@ -329,6 +343,7 @@ def item_crear(request, cotizacion_pk):
                 "orden": siguiente_orden,
                 "cantidad": 1,
                 "unidad": "Unidad",
+                **valores,
                 "descuento_porcentaje": 0,
             }
         )
@@ -337,6 +352,9 @@ def item_crear(request, cotizacion_pk):
         "form": form,
         "cotizacion": cotizacion,
         "titulo": "Agregar ítem",
+        "mostrar_tarifario": True,
+        "tarifario": catalogo,
+        "elegido": elegido,
         "texto_boton": "Agregar ítem",
     }
 

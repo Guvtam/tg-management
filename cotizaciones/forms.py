@@ -1,5 +1,4 @@
 from django import forms
-from core.widgets import ServicioInput
 
 from .models import Cotizacion, ItemCotizacion
 
@@ -262,7 +261,7 @@ class ItemCotizacionForm(forms.ModelForm):
                 }
             ),
             
-            "descripcion": ServicioInput(
+            "descripcion": forms.TextInput(
                 attrs={
                     "class": "form-control",
                     "placeholder": (
